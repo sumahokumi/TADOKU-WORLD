@@ -1,0 +1,21 @@
+body { font-family:'Arial',sans-serif; background:linear-gradient(120deg,#ffe4e1,#f0f8ff); color:#333; margin:0; padding:0;}
+.container { max-width:600px; margin:30px auto; background-color:#fff8f0; padding:20px; border-radius:20px; box-shadow:0 6px 12px rgba(0,0,0,0.15);}
+h1,h2{text-align:center;}
+input,select,button{display:block;width:100%;margin:5px 0;padding:10px;border-radius:15px;border:1px solid #ccc;}
+button{background-color:#ffb6c1;border:none;cursor:pointer;font-weight:bold;transition:background 0.3s;}
+button:hover{background-color:#ffa0b0;}
+.total{font-size:1.5em;text-align:center;}
+#bookList{margin-top:10px;}
+.book-card{padding:12px;margin-bottom:10px;border-radius:15px;transition:transform 0.3s;}
+.book-card:hover{transform:scale(1.02);}
+.book-card button{margin-top:5px;background-color:#add8e6;}
+.book-card button:hover{background-color:#87ceeb;}
+canvas{background-color:#fffafa; border-radius:15px; padding:10px; margin-top:10px;}
+
+/* ジャンル別色 */
+.novel { background-color:#ffe4e1; }      /* 小説 */
+.history { background-color:#add8e6; }    /* 歴史 */
+.science { background-color:#98fb98; }    /* 科学 */
+.picture { background-color:#ffebcd; }    /* 絵本 */
+.manga { background-color:#f0e68c; }      /* マンガ */
+.other { background-color:#d3d3d3; }      /* その他 */

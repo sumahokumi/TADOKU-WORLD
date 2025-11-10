@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>多読ログ☆</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container" id="login-screen">
+  <h1>📖多読ログ📖</h1>
+  <input type="password" id="password" placeholder="パスワード">
+  <button onclick="login()">ログイン</button>
+  <p>家族共通パスワードです</p>
+</div>
+
+<div class="container" id="dashboard" style="display:none;">
+  <h1>💬 Book Journey</h1>
+  <p class="total">累計語数: <span id="totalWords">0</span>語 🏆</p>
+
+  <h2>本を追加 ✨</h2>
+  <input type="text" id="bookTitle" placeholder="タイトル">
+  <input type="text" id="bookYL" placeholder="YL">
+  <input type="number" id="bookWords" placeholder="語数">
+  <input type="text" id="bookComment" placeholder="感想（絵文字OK）">
+  <input type="date" id="bookDate" placeholder="読了日">
+  
+  <!-- ジャンルプルダウン追加 -->
+  <select id="bookGenre">
+    <option value="">ジャンルを選択</option>
+    <option value="novel">📕 小説</option>
+    <option value="history">📘 歴史</option>
+    <option value="science">📗 科学</option>
+    <option value="picture">📙 絵本</option>
+    <option value="manga">📓 マンガ</option>
+    <option value="other">📔 その他</option>
+  </select>
+  
+  <button onclick="addBook()">追加</button>
+
+  <h2>読んだ本一覧 📖</h2>
+  <div id="bookList"></div>
+
+  <h2>累計語数グラフ 📊</h2>
+  <canvas id="wordsChart" height="200"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
